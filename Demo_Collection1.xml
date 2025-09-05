@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Collection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="demo-schema.xml">
+    <Header collectionid="collection-1">
+        <Title>Demo Collection 1</Title>
+        <Author>John Doe</Author>
+        <Description>This is a demo collection for testing purposes.</Description>
+        <Version>1.0</Version>
+        <Date>2024-06-15</Date>
+        <Tags>demo, test, collection</Tags>
+    </Header>
+    <Data>
+        <Item itemid="item-1">
+            <Name>Item 1</Name>
+            <Description>This is the first item in the collection.</Description>
+            <Date standard="2012-01-01">January 1st 2012</Date>
+            <Children>
+                <Item itemid="item-1-1">
+                    <Name>Subitem 1.1</Name>
+                    <Description>This is a subitem of Item 1.</Description>
+                    <Date standard="2012-01-02">January 2nd 2012</Date>
+                </Item>
+                <Item itemid="item-1-2">
+                    <Name>Subitem 1.2</Name>
+                    <Description>This is another subitem of Item 1.</Description>
+                    <Date standard="2012-01-03">January 3rd 2012</Date>
+                </Item>
+            </Children>
+        </Item>
+        <Item itemid="item-2">
+            <Name>Item 2</Name>
+            <Description>This is the second item in the collection.</Description>
+            <Date standard="2012-02-01">February 1st 2012</Date>
+        </Item>
+        <Item itemid="item-3">
+            <Name>Item 3</Name>
+            <Description>This is the third item in the collection.</Description>
+            <Date standard="2012-03-01">March 1st 2012</Date>
+            <Children>
+                <Item itemid="item-3-1">
+                    <Name>Subitem 3.1</Name>
+                    <Description>This is a subitem of Item 3.</Description>
+                    <Date standard="2012-03-02">March 2nd 2012</Date>
+                </Item>
+                <Item itemid="item-3-2">
+                    <Name>Subitem 3.2</Name>
+                    <Description>This is another subitem of Item 3.</Description>
+                    <Date standard="2012-03-03">March 3rd 2012</Date>
+                </Item>
+            </Children>
+        </Item>
+    </Data>
+</Collection>

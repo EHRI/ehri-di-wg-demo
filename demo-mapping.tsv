@@ -1,0 +1,36 @@
+target-path	target-node	source-node	value
+/	ead	/Collection
+/ead/	eadheader	.
+/ead/eadheader/	eadid	./Header/@collectionid	string()
+/ead/eadheader/	filedesc	.
+/ead/eadheader/filedesc/	titlestmt	.
+/ead/eadheader/filedesc/titlestmt/	titleproper	./Header/Title	text()
+/ead/	archdesc	./Header
+/ead/archdesc/	@level	.	'collection'
+/ead/archdesc/	did	.
+/ead/archdesc/did/	unitid	@collectionid	string()
+/ead/archdesc/did/	unittitle	./Title	text()
+/ead/archdesc/did/	unitdate	./Date	text()
+/ead/archdesc/did/unitdate/	@normal	./Date	replace(text(), "-", "")
+/ead/archdesc/	scopecontent	.
+/ead/archdesc/scopecontent/	p	./Description	text()
+/ead/archdesc/	dsc	/Collection/Data
+/ead/archdesc/dsc/	@type	.	"combined"
+/ead/archdesc/dsc/	c01	./Item
+/ead/archdesc/dsc/c01/	@level	.	"otherlevel"
+/ead/archdesc/dsc/c01/	did	.
+/ead/archdesc/dsc/c01/did/	unitid	@itemid	string()
+/ead/archdesc/dsc/c01/did/	unittitle	./Name	text()
+/ead/archdesc/dsc/c01/did/	unitdate	./Date	text()
+/ead/archdesc/dsc/c01/did/unitdate/	@normal	./@standard	replace(string(), "-", "")
+/ead/archdesc/dsc/c01/	scopecontent	.
+/ead/archdesc/dsc/c01/scopecontent/	p	./Description	text()
+/ead/archdesc/dsc/c01/	c02	./Children/Item
+/ead/archdesc/dsc/c01/c02/	@level	.	"otherlevel"
+/ead/archdesc/dsc/c01/c02/	did	.
+/ead/archdesc/dsc/c01/c02/did/	unitid	@itemid	string()
+/ead/archdesc/dsc/c01/c02/did/	unittitle	./Name	text()
+/ead/archdesc/dsc/c01/c02/did/	unitdate	./Date	text()
+/ead/archdesc/dsc/c01/c02/did/unitdate/	@normal	./@standard	replace(string(), "-", "")
+/ead/archdesc/dsc/c01/c02/	scopecontent	.
+/ead/archdesc/dsc/c01/c02/scopecontent/	p	./Description	text()

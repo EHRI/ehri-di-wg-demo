@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified"
+           attributeFormDefault="unqualified"
+           version="1.1">
+
+    <xs:element name="Collection">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="Header" type="HeaderType"/>
+                <xs:element name="Data" type="DataType"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:complexType name="HeaderType">
+        <xs:sequence>
+            <xs:element name="Title" type="xs:string"/>
+            <xs:element name="Author" type="xs:string"/>
+            <xs:element name="Description" type="xs:string"/>
+            <xs:element name="Version" type="xs:string"/>
+            <xs:element name="Date" type="xs:date"/>
+            <xs:element name="Tags" type="xs:string"/>
+        </xs:sequence>
+        <xs:attribute name="collectionid" type="xs:string" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="DataType">
+        <xs:sequence>
+            <xs:element name="Item" type="ItemType" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="ItemType">
+        <xs:sequence>
+            <xs:element name="Name" type="xs:string"/>
+            <xs:element name="Description" type="xs:string"/>
+            <xs:element name="Date" type="DateType" minOccurs="0" maxOccurs="1" />
+            <xs:element name="Children" type="ChildrenType" minOccurs="0"/>
+            <xs:element name="Identifier" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+        <xs:attribute name="itemid" type="xs:string" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="DateType">
+        <xs:simpleContent>
+            <xs:extension base="xs:string">
+                <xs:attribute name="standard" type="xs:date" use="required"/>
+            </xs:extension>
+        </xs:simpleContent>
+    </xs:complexType>
+
+    <xs:complexType name="ChildrenType">
+        <xs:sequence>
+            <xs:element name="Item" type="ItemType" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+</xs:schema>

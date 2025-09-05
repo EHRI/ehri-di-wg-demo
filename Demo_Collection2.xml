@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Collection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="demo-schema.xml">
+    <Header collectionid="collection-2">
+        <Title>Demo Collection 2</Title>
+        <Author>Jane Smith</Author>
+        <Description>This is another demo collection for testing purposes.</Description>
+        <Version>2.0</Version>
+        <Date>2024-06-20</Date>
+        <Tags>demo, test, collection, example</Tags>
+    </Header>
+    <Data>
+        <Item itemid="item-A">
+            <Name>Item A</Name>
+            <Description>This is the first item in the second collection.</Description>
+            <Date standard="2024-06-20">June 20th 2024</Date>
+            <Children>
+                <Item itemid="item-A-1">
+                    <Name>Subitem A.1</Name>
+                    <Description>This is a subitem of Item A.</Description>
+                    <Date standard="2024-06-21">June 21st 2024</Date>
+                </Item>
+                <Item itemid="item-A-2">
+                    <Name>Subitem A.2</Name>
+                    <Description>This is another subitem of Item A.</Description>
+                    <Date standard="2024-06-22">June 22nd 2024</Date>
+                </Item>
+            </Children>
+        </Item>
+        <Item itemid="item-B">
+            <Name>Item B</Name>
+            <Description>This is the second item in the second collection.</Description>
+            <Date standard="2024-07-01">July 1st 2024</Date>
+        </Item>
+        <Item itemid="item-C">
+            <Name>Item C</Name>
+            <Description>This is the third item in the second collection.</Description>
+            <Date standard="2024-08-01">August 1st 2024</Date>
+            <Children>
+                <Item itemid="item-C-1">
+                    <Name>Subitem C.1</Name>
+                    <Description>This is a subitem of Item C.</Description>
+                    <Date standard="2024-08-02">August 2nd 2024</Date>
+                </Item>
+                <Item itemid="item-C-2">
+                    <Name>Subitem C.2</Name>
+                    <Description>This is another subitem of Item C.</Description>
+                    <Date standard="2024-08-03">August 3rd 2024</Date>
+                </Item>
+            </Children>
+        </Item>
+    </Data>
+</Collection>
